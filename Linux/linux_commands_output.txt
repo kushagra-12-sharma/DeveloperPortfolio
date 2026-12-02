@@ -1,0 +1,34 @@
+=== User ===
+kushagrasharma
+=== Current folder ===
+/Users/kushagrasharma/Desktop
+=== System info ===
+Darwin Kushagras-MacBook-Air.local 25.6.0 Darwin Kernel Version 25.6.0: Tue Aug 18 17:49:54 PDT 2026; root:xnu-12377.161.15.700.19~2/RELEASE_ARM64_T8142 arm64
+=== macOS version ===
+ProductName:		macOS
+ProductVersion:		26.7.1
+BuildVersion:		25G241
+=== Date ===
+Wed Dec  2 10:33:53 IST 2026
+=== Uptime ===
+10:33  up 1 day, 23:17, 2 users, load averages: 1.93 1.89 1.94
+=== Disk usage ===
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   277Gi     5%    459k  2.9G    0%   /
+devfs            198Ki   198Ki     0Bi   100%     686     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   277Gi     1%       0  2.9G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   7.5Gi   277Gi     3%    1.1k  2.9G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi    56Mi   277Gi     1%     276  2.9G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.8Mi   528Mi     2%      38  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.8Mi   528Mi     2%     902  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   162Gi   277Gi    37%    1.0M  2.9G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk2s1     5.0Gi   1.5Gi   3.5Gi    31%      49   36M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s1     460Gi    12Gi   277Gi     5%    459k  2.9G    0%   /System/Volumes/Update/mnt1
+=== Files on Desktop ===
+total 32
+drwx------+  4 kushagrasharma  staff   128  2 Dec 10:33 .
+drwxr-x---+ 62 kushagrasharma  staff  1984  2 Dec 10:33 ..
+-rw-r--r--@  1 kushagrasharma  staff  8196 30 Nov 11:17 .DS_Store
+-rw-r--r--@  1 kushagrasharma  staff  1661  2 Dec 10:33 linux_commands_output.txt
