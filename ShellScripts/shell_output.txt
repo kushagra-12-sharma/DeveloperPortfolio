@@ -1,0 +1,6 @@
+=== System Report ===
+User: kushagrasharma
+Date: Wed Dec  2 10:52:46 IST 2026
+Disk usage:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   277Gi     5%    459k  2.9G    0%   /
